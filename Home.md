@@ -21,7 +21,9 @@
          1. http://raspisms.raspbian-france.fr
          1. http://raspbian-france.fr
 1. Airplay
-    1. .   
+    1. SharePort
+1. Arduino en complément contrôleur PWM
+
 ## Notes revue 1
 1. Sécuriser SSH https://goo.gl/TWLM8g
 1. Batterie PiJuice https://goo.gl/EQc4W7
