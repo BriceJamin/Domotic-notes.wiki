@@ -31,7 +31,7 @@
             1. [Usage like a push button](https://www.jeedom.com/forum/viewtopic.php?p=562187&sid=a006a7d340d3763b0af78cc4f6077a7e#p562187)
         1. [Electrodragon](https://www.electrodragon.com/product/wifi-iot-relay-board-spdt-based-esp8266/)
             1. [All usage at home](https://www.jeedom.com/forum/viewtopic.php?f=185&t=32859)
-        1. [Romain choice](https://www.amazon.fr/Interrupteur-T%C3%A9l%C3%A9commande-commutation-Minuteries-Compatible/dp/B07DXK1WBX/)
+        1. [eMylo](https://www.amazon.fr/Interrupteur-T%C3%A9l%C3%A9commande-commutation-Minuteries-Compatible/dp/B07DXK1WBX/) (Romain choice)
 
 ## Notes revue 1
 1. [Sécuriser SSH](https://goo.gl/TWLM8g)
