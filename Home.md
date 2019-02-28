@@ -25,27 +25,26 @@
 1. Arduino en complément contrôleur PWM
 1. Switch wifi
     1. Doc
-        1. https://en.wikipedia.org/wiki/Switch#Contact_terminology
+        1. [All type of contacts](https://en.wikipedia.org/wiki/Switch#Contact_terminology)
     1. Material
-        1. Sonoff https://www.amazon.fr/gp/product/B0784C6FZ2/ref=ppx_yo_dt_b_asin_title_o01__o00_s00?ie=UTF8&psc=1
-            1. Usage like a push button https://www.jeedom.com/forum/viewtopic.php?p=562187&sid=a006a7d340d3763b0af78cc4f6077a7e#p562187
-        1. Electrodragon https://www.electrodragon.com/product/wifi-iot-relay-board-spdt-based-esp8266/
-            1. ALl usage at home https://www.jeedom.com/forum/viewtopic.php?f=185&t=32859
+        1. [Sonoff](https://www.amazon.fr/gp/product/B0784C6FZ2/ref=ppx_yo_dt_b_asin_title_o01__o00_s00?ie=UTF8&psc=1)
+            1. [Usage like a push button](https://www.jeedom.com/forum/viewtopic.php?p=562187&sid=a006a7d340d3763b0af78cc4f6077a7e#p562187)
+        1. [Electrodragon](https://www.electrodragon.com/product/wifi-iot-relay-board-spdt-based-esp8266/)
+            1. [All usage at home](https://www.jeedom.com/forum/viewtopic.php?f=185&t=32859)
+        1. [Romain choice](https://www.amazon.fr/Interrupteur-T%C3%A9l%C3%A9commande-commutation-Minuteries-Compatible/dp/B07DXK1WBX/)
 
 ## Notes revue 1
-1. Sécuriser SSH https://goo.gl/TWLM8g
-1. Batterie PiJuice https://goo.gl/EQc4W7
-1. Disque dur https://goo.gl/x3MCQJ
+1. [Sécuriser SSH](https://goo.gl/TWLM8g)
+1. [Batterie PiJuice](https://goo.gl/EQc4W7)
+1. [Disque dur](https://goo.gl/x3MCQJ)
 1. piZero
 1. ZeroBorg
 1. EnviropHat
 1. Zero4U
-1. Matrix Creator Full Capteur 
-    1. https://goo.gl/4hrzSL
-    1. https://goo.gl/ysNbbt
-1. Energie Pi-mote 4u.co.uk
+1. Matrix Creator Full Capteur [link1](https://goo.gl/4hrzSL), [link2](https://goo.gl/ysNbbt)
+1. [Energie Pi-mote](4u.co.uk)
 1. SenseHat Sensdy (gazs)
-1. Caméra Pipan https://goo.gl/xEt9hK
+1. [Caméra Pipan](https://goo.gl/xEt9hK)
 1. Panneau tactile PrumHat
 
 ## Extraction liens revue 2
