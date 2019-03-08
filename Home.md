@@ -1,5 +1,3 @@
-# Wiki
-
 # Get Raspbian version number
 
 # PiDrive
