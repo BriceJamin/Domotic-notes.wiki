@@ -1,5 +1,4 @@
 # Wiki
-Searching for a good HDD.
 
 # Get Raspbian version number
 
